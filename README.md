@@ -1,16 +1,37 @@
+<h1 align="center">Mehmet Karaman</h1>
+<p align="center"><strong>Yazılım Geliştirici ve Teknoloji Girişimcisi</strong></p>
 <p align="center">
-  <a href="https://mehmetkaraman.com/"><img src="https://mehmetkaraman.com/assets/mehmet-karaman.jpg" width="540" alt="Mehmet Karaman · Sağlık Bilişimi ve Yazılım Geliştiricisi"></a>
+  <a href="https://mehmetkaraman.com/">Portföy</a> ·
+  <a href="https://karamanstudios.com/">Karaman Studios</a> ·
+  <a href="https://www.linkedin.com/in/mehmet-karaman-6a3761227/">LinkedIn</a> ·
+  <a href="https://mehmetkaraman.com/demo/ventilator-ocr/">Ventilatör OCR demosu</a>
 </p>
 
-<p align="center">
-  <a href="https://mehmetkaraman.com/"><strong>Portföy</strong></a> · <a href="https://www.linkedin.com/in/mehmet-karaman-6a3761227/">LinkedIn</a> · <a href="https://github.com/mtk-code/agent-monitoring-system">Agent Monitoring System</a>
-</p>
+## Kurumsal yazılım
 
-## Sağlık bilişimi projeleri
+### [Agent Monitoring System](https://github.com/mtk-code/agent-monitoring-system)
+
+**Python** istemcileri işlemci, bellek ve disk kullanımını **FastAPI** servisine gönderiyor. Panel her cihazın son bağlantı zamanını gösteriyor. 30 saniye boyunca ölçüm gelmezse cihazı çevrimdışı olarak işaretliyor.
+
+[Kaynak kodu ve kurulum](https://github.com/mtk-code/agent-monitoring-system#readme) · [Sistem mimarisi](https://mehmetkaraman.com/yazilar/agent-monitoring-system/) · [Proje akışı](https://mehmetkaraman.com/projeler/agent-monitoring-system/)
+
+### [Plan B · Sipariş ve stok takibi](https://mehmetkaraman.com/projeler/plan-b/)
+
+Bir mobilya siparişindeki sandalye adedi ikiden üçe çıktığında stoktan yalnızca bir sandalye daha düşmeli. **C# ve ASP.NET** ile geliştirilen Plan B, sepet değişikliklerini eski ve yeni adet arasındaki fark üzerinden işliyor.
+
+## [Karaman Studios](https://mehmetkaraman.com/projeler/karaman-studios/) · Mobil oyun girişimi
+
+**[Sinir Komşu](https://mehmetkaraman.com/projeler/sinir-komsu/)**, Karaman Studios adıyla yayımlanan bir mobil oyun. Oyuncu, sandalye sürükleyerek veya matkap çalıştırarak alt kattaki komşunun sabrını zorluyor. **Flutter ve Flame** ile geliştirilen Android oyunu Google Play’de **1.000+ indirmeye** ulaştı.
+
+[Google Play’de incele](https://play.google.com/store/apps/details?id=com.karamanstudios.sinirkomsu&hl=tr) · [Stüdyonun diğer oyunları](https://karamanstudios.com/)
+
+## Sağlık bilişimi
 
 ### [Radyoloji Bilgi Sistemi ve PACS entegrasyonu](https://mehmetkaraman.com/projeler/radyoloji/)
 
-Bir tetkikin istemden çekime, görüntü arşivinden rapor onayına kadar geçtiği aşamaları aynı iş listesinde gösteriyor. İstem başına tekrarlanan hesaplar tek sorguda toplandı. **10.000 örnek istemle yapılan testte** özet sorgusunun süresi **2,5 saniyeden 93 milisaniyeye** indi.
+Tetkik istemi, çekim, görüntü arşivi ve rapor onayı aynı iş listesinden izlenebiliyor. İstem başına tekrarlanan hesaplar tek sorguda toplandı. **10.000 sentetik istemle yapılan testte** iş listesinin özet sorgusu **2,5 saniyeden 93 milisaniyeye** indi.
+
+[Performans ölçümü](https://mehmetkaraman.com/yazilar/radyoloji/) · [DICOM, RIS ve PACS entegrasyonu](https://mehmetkaraman.com/yazilar/dicom-ris-pacs/)
 
 ### [Hekim hakediş otomasyonu](https://mehmetkaraman.com/projeler/hakedis/)
 
@@ -18,14 +39,8 @@ Hekimin bireysel hesabıyla genel icmal arasındaki farkı işlem bazında göst
 
 ### [Ventilatör OCR](https://mehmetkaraman.com/projeler/ventilator-ocr/)
 
-**Ekrandaki sıfır gerçek mi, yoksa görüntü okunamadı mı?** Ar-Ge prototipi, eksik okumaları ayırt etmek için üç ardışık kareyi karşılaştırıyor. Klinik kullanım için doğrulanmadı.
+**Ekrandaki değer sıfır mı, yoksa görüntü okunamadı mı?** Ar-Ge prototipi, eksik okumaları ayırt etmek için üç ardışık kareyi karşılaştırıyor. Klinik kullanım için doğrulanmadı.
 
-[Üç kareyle okuma yöntemini ve örnekleri incele →](https://mehmetkaraman.com/yazilar/ventilator-ocr/)
+[İnteraktif demoyu dene](https://mehmetkaraman.com/demo/ventilator-ocr/) · [Okuma yöntemi ve örnekler](https://mehmetkaraman.com/yazilar/ventilator-ocr/)
 
-## Kaynak kodu
-
-**[Agent Monitoring System](https://github.com/mtk-code/agent-monitoring-system)** bilgisayarların işlemci, bellek ve disk kullanımını tek panelde topluyor. Düzenli durum sinyali göndermeyi bırakan cihazları işaretliyor.
-
-`Python` · `FastAPI` · `SQLite` · `Docker`
-
-[Proje akışı](https://mehmetkaraman.com/projeler/agent-monitoring-system/) · [Kaynak kodu ve kurulum](https://github.com/mtk-code/agent-monitoring-system#readme)
+[Tüm projeleri incele →](https://mehmetkaraman.com/projeler/)
