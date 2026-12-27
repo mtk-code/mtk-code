@@ -2,7 +2,7 @@
 <p align="center"><strong>Yazılım Geliştirici ve Teknoloji Girişimcisi</strong></p>
 <p align="center">
   <a href="https://mehmetkaraman.com/">Portföy</a> ·
-  <a href="https://karamanstudios.com/">Karaman Studios</a> ·
+  <a href="https://karamanstudios.com/tr/mehmet-karaman/">Karaman Studios kurucu profili</a> ·
   <a href="https://www.linkedin.com/in/mehmet-karaman-6a3761227/">LinkedIn</a> ·
   <a href="https://mehmetkaraman.com/demo/ventilator-ocr/">Ventilatör OCR demosu</a>
 </p>
@@ -19,11 +19,19 @@
 
 Bir mobilya siparişindeki sandalye adedi ikiden üçe çıktığında stoktan yalnızca bir sandalye daha düşmeli. **C# ve ASP.NET** ile geliştirilen Plan B, sepet değişikliklerini eski ve yeni adet arasındaki fark üzerinden işliyor.
 
-## [Karaman Studios](https://mehmetkaraman.com/projeler/karaman-studios/) · Mobil oyun girişimi
+## [Karaman Studios](https://karamanstudios.com/tr/) · Kurucu ve oyun geliştiricisi
 
-**[Sinir Komşu](https://mehmetkaraman.com/projeler/sinir-komsu/)**, Karaman Studios adıyla yayımlanan bir mobil oyun. Oyuncu, sandalye sürükleyerek veya matkap çalıştırarak alt kattaki komşunun sabrını zorluyor. **Flutter ve Flame** ile geliştirilen Android oyunu Google Play’de **1.000+ indirmeye** ulaştı.
+### [Sinir Komşu](https://mehmetkaraman.com/projeler/sinir-komsu/) · Flutter ve Flame
 
-[Google Play’de incele](https://play.google.com/store/apps/details?id=com.karamanstudios.sinirkomsu&hl=tr) · [Stüdyonun diğer oyunları](https://karamanstudios.com/)
+Oyuncu, sandalye sürükleyerek veya matkap çalıştırarak alt kattaki komşunun sabrını zorluyor. Android oyunu Google Play’de **1.000+ indirmeye** ulaştı.
+
+[Google Play’de incele](https://play.google.com/store/apps/details?id=com.karamanstudios.sinirkomsu&hl=tr) · [Stüdyonun kuruluşu](https://mehmetkaraman.com/projeler/karaman-studios/)
+
+### [Gariban Simulator 3D](https://mehmetkaraman.com/projeler/gariban-simulator/) · Godot 4 ve GDScript
+
+Oyuncunun bir haftalık bütçesi, mahallede aldığı günlük kararlarla değişiyor. Tost fiyatındaki artış bile gün sonunda borca ayırabileceği parayı etkiliyor.
+
+[Beta Kulübü’nde Gariban Simulator 3D ve Sinir Komşu 2 testlerine katıl](https://beta.mehmetkaraman.com/)
 
 ## Sağlık bilişimi
 
@@ -35,11 +43,13 @@ Tetkik istemi, çekim, görüntü arşivi ve rapor onayı aynı iş listesinden 
 
 ### [Hekim hakediş otomasyonu](https://mehmetkaraman.com/projeler/hakedis/)
 
-Hekimin bireysel hesabıyla genel icmal arasındaki farkı işlem bazında gösteriyor. İlk şubede bu karşılaştırma sayesinde aynı kesintinin genel icmalde ikinci kez uygulandığı tespit edildi.
+Hekimin bireysel hesabıyla genel icmal arasındaki farkları işlem bazında gösteriyor. Örneğin, aynı kesintinin iki kez uygulandığı satırları bulmayı kolaylaştırıyor.
+
+[Hesaplama ve doğrulama yöntemi](https://mehmetkaraman.com/yazilar/hakedis/)
 
 ### [Ventilatör OCR](https://mehmetkaraman.com/projeler/ventilator-ocr/)
 
-**Ekrandaki değer sıfır mı, yoksa görüntü okunamadı mı?** Ar-Ge prototipi, eksik okumaları ayırt etmek için üç ardışık kareyi karşılaştırıyor. Klinik kullanım için doğrulanmadı.
+**Ekrandaki değer sıfır mı, yoksa görüntü okunamadı mı?** Ar-Ge prototipi, eksik okumaları ayırt etmek için üç ardışık kareyi karşılaştırıyor. Demo sentetik verilerle çalışıyor. Prototip klinik kullanım için doğrulanmadı.
 
 [İnteraktif demoyu dene](https://mehmetkaraman.com/demo/ventilator-ocr/) · [Okuma yöntemi ve örnekler](https://mehmetkaraman.com/yazilar/ventilator-ocr/)
 
