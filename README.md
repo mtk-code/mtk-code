@@ -3,8 +3,7 @@
 <p align="center">
   <a href="https://mehmetkaraman.com/">Portföy</a> ·
   <a href="https://karamanstudios.com/tr/mehmet-karaman/">Karaman Studios kurucu profili</a> ·
-  <a href="https://www.linkedin.com/in/mehmet-karaman-6a3761227/">LinkedIn</a> ·
-  <a href="https://mehmetkaraman.com/demo/ventilator-ocr/">Ventilatör OCR demosu</a>
+  <a href="https://www.linkedin.com/in/mehmet-karaman-6a3761227/">LinkedIn</a>
 </p>
 
 ## Kurumsal yazılım
@@ -46,11 +45,5 @@ Tetkik istemi, çekim, görüntü arşivi ve rapor onayı aynı iş listesinden 
 Hekimin bireysel hesabıyla genel icmal arasındaki farkları işlem bazında gösteriyor. Örneğin, aynı kesintinin iki kez uygulandığı satırları bulmayı kolaylaştırıyor.
 
 [Hesaplama ve doğrulama yöntemi](https://mehmetkaraman.com/yazilar/hakedis/)
-
-### [Ventilatör OCR](https://mehmetkaraman.com/projeler/ventilator-ocr/)
-
-**Ekrandaki değer sıfır mı, yoksa görüntü okunamadı mı?** Ar-Ge prototipi, eksik okumaları ayırt etmek için üç ardışık kareyi karşılaştırıyor. Demo sentetik verilerle çalışıyor. Prototip klinik kullanım için doğrulanmadı.
-
-[İnteraktif demoyu dene](https://mehmetkaraman.com/demo/ventilator-ocr/) · [Okuma yöntemi ve örnekler](https://mehmetkaraman.com/yazilar/ventilator-ocr/)
 
 [Tüm projeleri incele →](https://mehmetkaraman.com/projeler/)
